@@ -1,0 +1,16 @@
+{
+  "name": "framelocal-free",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local renderer for clean editorial cards and short 9:16 clips.",
+  "license": "MIT",
+  "scripts": {
+    "card": "node render_card.js",
+    "reel": "node render_card.js --mode reel",
+    "check": "bash check_env.sh"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "playwright-core": "^1.49.0"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "_comment": "Edit only the text fields below. Lines in \"title\" can be broken with \\n. Pick a style: \"risograph\" is included in this free template. \"serif\" and extra presets are part of the Full Box. \"reel.duration\" is 6-8 seconds.",
+  "style": "risograph",
+  "kicker": "Example data",
+  "meta": "Local vs cloud AI tools",
+  "title": "Local AI tools cost less\nthan the cloud",
+  "title_accent": "less",
+  "subtitle": "Monthly cost of a small summarizer workload, example data",
+  "items_heading": "Monthly cost, example data",
+  "items": [
+    { "label": "Local model on your laptop", "value": "$0", "amount": 0, "highlight": true },
+    { "label": "Cloud API, pay per token", "value": "$18", "amount": 18 },
+    { "label": "Cloud workspace seat", "value": "$30", "amount": 30 },
+    { "label": "Cloud API + team seats", "value": "$74", "amount": 74 }
+  ],
+  "steps_heading": "A simple 3-step workflow",
+  "steps": [
+    { "index": "01", "title": "Collect the notes", "text": "Put the source text in one folder." },
+    { "index": "02", "title": "Run the local model", "text": "Summarize on your own machine." },
+    { "index": "03", "title": "Review and publish", "text": "Check the result, then post it." }
+  ],
+  "callout": { "value": "$0", "text": "monthly fee once the local model is set up" },
+  "footer": "Example data for layout only · not a benchmark",
+  "card": { "width": 1600, "height": 900 },
+  "reel": { "duration": 7, "fps": 30 }
+}
