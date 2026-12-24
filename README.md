@@ -84,7 +84,7 @@ bash sanitize_media.sh input.png clean_copy.png
 ## Full Box
 
 The Full Box adds the Scholarly Serif style and extra presets, more layouts, and a guided setup.
-Pre-order: [PREORDER_LINK]
+Pre-order: https://app.lava.top/framelocal
 
 ## License
 
